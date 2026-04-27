@@ -4,20 +4,20 @@
 
 using namespace std;
 
-void swap(int a, int b) {
-	int t = a;
-	a = b;
-	b = t;
+void swap(int* a, int* b) {
+	int t = *a;
+	*a = *b;
+	*b = t;
 }
 
 int main() {
-	int x = 10, y = 7;
+	int x = 10, b = 7;
 
-	cout << "Befor x: " << x << ", y = " << y << endl;
+	cout << "Befor x: " << x << ", b = " << b << endl;
 
-	swap(x, y);
+	swap(&x, &b);
 
-	cout << "Befor x: " << x << ", y = " << y << endl;
+	cout << "After x: " << x << ", b = " << b << endl;
 
 
 	return 0;
